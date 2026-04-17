@@ -1,0 +1,11 @@
+{
+  "name": "botpanel-dashboard",
+  "version": "1.0.0",
+  "description": "BotPanel — WhatsApp Bot Dashboard",
+  "scripts": {
+    "start": "npx serve . -p ${PORT:-3000}"
+  },
+  "dependencies": {
+    "serve": "latest"
+  }
+}
